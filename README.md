@@ -41,16 +41,18 @@ Frontend (Angular) <----> Backend (Spring Boot) <----> Database (Postgres)
 
 ## 📂 Project Structure
 
-student-course-portal/
-├── backend/
+```
+Repository/
+├── student-course-portal<backend>/
 │ ├── src/main/java/com/aditya/student/course/portal/
 │ ├── pom.xml
 │ └── README.md
-├── frontend/
+├── course-portal<frontend>/
 │ ├── src/
 │ ├── angular.json
 │ └── README.md
 └── README.md (this file)
+```
 
 ## ⚙ Technologies Used
 
